@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="246" viewBox="0 0 1200 246" role="img" aria-label="Sargunpreet Singh — Full-stack developer">
+  <title>Sargunpreet Singh — Full-stack developer</title>
+  <defs>
+    <linearGradient id="fold" x2="0.85" y2="1"><stop stop-color="#68edec"/><stop offset=".46" stop-color="#68c7ff"/><stop offset="1" stop-color="#5568ee"/></linearGradient>
+    <clipPath id="edge"><rect width="1200" height="246" rx="19"/></clipPath>
+    <linearGradient id="paper" x2="1" y2=".25"><stop stop-color="#0a1122"/><stop offset="1" stop-color="#111933"/></linearGradient>
+    <radialGradient id="aura" cx=".84" cy=".58" r=".48"><stop stop-color="#32388c" stop-opacity=".48"/><stop offset="1" stop-color="#142043" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="675" x2="1200"><stop stop-color="#617bfc" stop-opacity="0"/><stop offset=".35" stop-color="#827bff"/><stop offset=".73" stop-color="#54c5ff"/><stop offset="1" stop-color="#91fff2"/></linearGradient>
+    <linearGradient id="bar" x2=".1" y2="1"><stop stop-color="#829dff"/><stop offset="1" stop-color="#5646d0" stop-opacity=".22"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.1" fill="#abbaff" opacity=".27"/></pattern>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="246" fill="url(#paper)"/>
+    <rect width="1200" height="246" fill="url(#aura)"/>
+    <rect x="600" width="600" height="246" fill="url(#dots)"/>
+    <g fill="none" stroke="url(#line)" stroke-linejoin="round" stroke-width="1.6"><path opacity="1" d="M555 175 C640 175 670 105 755 140 S877 230 970 95 S1080 -7 1240 127"/>
+<path opacity="0.98" d="M555 176.95 C640 176.95 670 108.59 755 142.31 S877 224.49 970 97.51 S1080 -0.59 1240 124.72"/>
+<path opacity="0.97" d="M555 178.9 C640 178.9 670 112.18 755 144.62 S877 218.97 970 100.03 S1080 5.82 1240 122.44"/>
+<path opacity="0.95" d="M555 180.85 C640 180.85 670 115.77 755 146.92 S877 213.46 970 102.54 S1080 12.23 1240 120.15"/>
+<path opacity="0.94" d="M555 182.79 C640 182.79 670 119.36 755 149.23 S877 207.95 970 105.05 S1080 18.64 1240 117.87"/>
+<path opacity="0.92" d="M555 184.74 C640 184.74 670 122.95 755 151.54 S877 202.44 970 107.56 S1080 25.05 1240 115.59"/>
+<path opacity="0.91" d="M555 186.69 C640 186.69 670 126.54 755 153.85 S877 196.92 970 110.08 S1080 31.46 1240 113.31"/>
+<path opacity="0.89" d="M555 188.64 C640 188.64 670 130.13 755 156.15 S877 191.41 970 112.59 S1080 37.87 1240 111.03"/>
+<path opacity="0.88" d="M555 190.59 C640 190.59 670 133.72 755 158.46 S877 185.9 970 115.1 S1080 44.28 1240 108.74"/>
+<path opacity="0.86" d="M555 192.54 C640 192.54 670 137.31 755 160.77 S877 180.38 970 117.62 S1080 50.69 1240 106.46"/>
+<path opacity="0.85" d="M555 194.49 C640 194.49 670 140.9 755 163.08 S877 174.87 970 120.13 S1080 57.1 1240 104.18"/>
+<path opacity="0.83" d="M555 196.44 C640 196.44 670 144.49 755 165.38 S877 169.36 970 122.64 S1080 63.51 1240 101.9"/>
+<path opacity="0.82" d="M555 198.38 C640 198.38 670 148.08 755 167.69 S877 163.85 970 125.15 S1080 69.92 1240 99.62"/>
+<path opacity="0.8" d="M555 200.33 C640 200.33 670 151.67 755 170 S877 158.33 970 127.67 S1080 76.33 1240 97.33"/>
+<path opacity="0.79" d="M555 202.28 C640 202.28 670 155.26 755 172.31 S877 152.82 970 130.18 S1080 82.74 1240 95.05"/>
+<path opacity="0.77" d="M555 204.23 C640 204.23 670 158.85 755 174.62 S877 147.31 970 132.69 S1080 89.15 1240 92.77"/>
+<path opacity="0.76" d="M555 206.18 C640 206.18 670 162.44 755 176.92 S877 141.79 970 135.21 S1080 95.56 1240 90.49"/>
+<path opacity="0.74" d="M555 208.13 C640 208.13 670 166.03 755 179.23 S877 136.28 970 137.72 S1080 101.97 1240 88.21"/>
+<path opacity="0.73" d="M555 210.08 C640 210.08 670 169.62 755 181.54 S877 130.77 970 140.23 S1080 108.38 1240 85.92"/>
+<path opacity="0.71" d="M555 212.03 C640 212.03 670 173.21 755 183.85 S877 125.26 970 142.74 S1080 114.79 1240 83.64"/>
+<path opacity="0.7" d="M555 213.97 C640 213.97 670 176.79 755 186.15 S877 119.74 970 145.26 S1080 121.21 1240 81.36"/>
+<path opacity="0.68" d="M555 215.92 C640 215.92 670 180.38 755 188.46 S877 114.23 970 147.77 S1080 127.62 1240 79.08"/>
+<path opacity="0.67" d="M555 217.87 C640 217.87 670 183.97 755 190.77 S877 108.72 970 150.28 S1080 134.03 1240 76.79"/>
+<path opacity="0.65" d="M555 219.82 C640 219.82 670 187.56 755 193.08 S877 103.21 970 152.79 S1080 140.44 1240 74.51"/>
+<path opacity="0.64" d="M555 221.77 C640 221.77 670 191.15 755 195.38 S877 97.69 970 155.31 S1080 146.85 1240 72.23"/>
+<path opacity="0.62" d="M555 223.72 C640 223.72 670 194.74 755 197.69 S877 92.18 970 157.82 S1080 153.26 1240 69.95"/>
+<path opacity="0.61" d="M555 225.67 C640 225.67 670 198.33 755 200 S877 86.67 970 160.33 S1080 159.67 1240 67.67"/>
+<path opacity="0.59" d="M555 227.62 C640 227.62 670 201.92 755 202.31 S877 81.15 970 162.85 S1080 166.08 1240 65.38"/>
+<path opacity="0.58" d="M555 229.56 C640 229.56 670 205.51 755 204.62 S877 75.64 970 165.36 S1080 172.49 1240 63.1"/>
+<path opacity="0.56" d="M555 231.51 C640 231.51 670 209.1 755 206.92 S877 70.13 970 167.87 S1080 178.9 1240 60.82"/>
+<path opacity="0.55" d="M555 233.46 C640 233.46 670 212.69 755 209.23 S877 64.62 970 170.38 S1080 185.31 1240 58.54"/>
+<path opacity="0.53" d="M555 235.41 C640 235.41 670 216.28 755 211.54 S877 59.1 970 172.9 S1080 191.72 1240 56.26"/>
+<path opacity="0.52" d="M555 237.36 C640 237.36 670 219.87 755 213.85 S877 53.59 970 175.41 S1080 198.13 1240 53.97"/>
+<path opacity="0.5" d="M555 239.31 C640 239.31 670 223.46 755 216.15 S877 48.08 970 177.92 S1080 204.54 1240 51.69"/>
+<path opacity="0.49" d="M555 241.26 C640 241.26 670 227.05 755 218.46 S877 42.56 970 180.44 S1080 210.95 1240 49.41"/>
+<path opacity="0.47" d="M555 243.21 C640 243.21 670 230.64 755 220.77 S877 37.05 970 182.95 S1080 217.36 1240 47.13"/>
+<path opacity="0.46" d="M555 245.15 C640 245.15 670 234.23 755 223.08 S877 31.54 970 185.46 S1080 223.77 1240 44.85"/>
+<path opacity="0.44" d="M555 247.1 C640 247.1 670 237.82 755 225.38 S877 26.03 970 187.97 S1080 230.18 1240 42.56"/>
+<path opacity="0.43" d="M555 249.05 C640 249.05 670 241.41 755 227.69 S877 20.51 970 190.49 S1080 236.59 1240 40.28"/>
+<path opacity="0.41" d="M555 251 C640 251 670 245 755 230 S877 15 970 193 S1080 243 1240 38"/></g>
+    <g transform="translate(56 61) scale(.4)"><path d="M4 33 30 7h64L74 27H44L37 34H6z" fill="#a1fbf2"/><path d="M96 67 70 93H6l20-20h30l7-7h31z" fill="#8a95ff"/><path d="M4 33h34l58 34H62z" fill="url(#fold)"/></g>
+    <text x="111" y="89" font-family="Consolas,monospace" fill="#a1e7fe" font-size="22" font-weight="bold" letter-spacing="3.2">FULL-STACK DEVELOPER</text>
+    <text x="54" y="172" font-family="Arial,Helvetica,sans-serif" font-size="71" letter-spacing="-3.2" fill="#f5f8ff" font-weight="700">Sargunpreet Singh</text>
+  </g>
+</svg>
