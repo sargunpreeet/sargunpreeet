@@ -1,20 +1,19 @@
-![Sargunpreet Singh — Full-stack developer](./docs/header.svg)
+![Sargunpreet Singh — Data Analytics & AI](./docs/header.svg)
 
-I like being able to click a number and see where it came from. In my projects, you can trace a sales total back to individual orders or a website score back to the checks behind it.
+I build tools that make data easier to check. My main project, **QueryCanvas**, lets you ask a question about a spreadsheet and trace the answer back to the rows it counted.
 
-### [QueryCanvas](https://github.com/sargunpreeet/QueryCanvas) &nbsp;·&nbsp; [Open demo ↗](https://sargunpreeet.github.io/QueryCanvas/)
+[![Open the QueryCanvas demo. Sample monthly revenue for 2025 totals $1,428,509, up 23.1% from 2024.](./docs/querycanvas.svg)](https://sargunpreeet.github.io/QueryCanvas/)
 
-Explore a spreadsheet, build a dashboard and check the math behind each chart. In the demo, select **Electronics** and open **View rows** to see which orders contributed to the total.
+**[Try QueryCanvas](https://sargunpreeet.github.io/QueryCanvas/)** &nbsp;·&nbsp; [Source code](https://github.com/sargunpreeet/QueryCanvas) &nbsp;·&nbsp; [How the calculations work](https://github.com/sargunpreeet/QueryCanvas#how-a-question-becomes-a-chart)
 
-In the full app, Gemini proposes a [query plan](https://github.com/sargunpreeet/QueryCanvas/blob/main/lib/planner.ts). A [TypeScript engine](https://github.com/sargunpreeet/QueryCanvas/blob/main/lib/analytics.ts) validates the plan and calculates the result.
+Try selecting **Electronics** in the sample dashboard. Open **View rows** to see the 2,532 orders behind the $561,805 total.
 
-### [SitePulse AI](https://github.com/sargunpreeet/sitepulse-ai) &nbsp;·&nbsp; [Open demo ↗](https://sargunpreeet.github.io/sitepulse-ai/)
+### More projects
 
-Run a website audit, compare mobile and desktop results, and turn a failed check into a task. Try asking the analyst **“What should I fix first?”**
+<p align="center">
+  <a href="https://github.com/sargunpreeet/sitepulse-ai"><img width="32%" alt="SitePulse AI — website audits" src="./docs/sitepulse.svg"></a>
+  <a href="https://github.com/sargunpreeet/Online-Food-Ordering-System"><img width="32%" alt="Restaurant orders — MySQL schema" src="./docs/orders.svg"></a>
+  <a href="https://github.com/sargunpreeet/Food-Management-System"><img width="32%" alt="Inventory and billing — C++ CLI" src="./docs/inventory.svg"></a>
+</p>
 
-The [audit engine](https://github.com/sargunpreeet/sitepulse-ai/blob/main/lib/inspect.ts) handles page checks and Lighthouse reports. The [analyst](https://github.com/sargunpreeet/sitepulse-ai/blob/main/lib/analyst.ts) supports Gemini and a local classifier.
-
-### Database and C++ projects
-
-- [Restaurant orders](https://github.com/sargunpreeet/Online-Food-Ordering-System) · A MySQL schema with a worked example of joining line items and calculating order totals.
-- [Inventory and billing](https://github.com/sargunpreeet/Food-Management-System) · A C++ command-line app that updates stock, applies quantity discounts and flags items for restocking.
+[SitePulse demo](https://sargunpreeet.github.io/sitepulse-ai/) &nbsp;·&nbsp; [Order schema](https://github.com/sargunpreeet/Online-Food-Ordering-System#data-model) &nbsp;·&nbsp; [Sample sale](https://github.com/sargunpreeet/Food-Management-System#try-a-sample-sale)

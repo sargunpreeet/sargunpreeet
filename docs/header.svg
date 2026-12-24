@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="246" viewBox="0 0 1200 246" role="img" aria-label="Sargunpreet Singh — Full-stack developer">
-  <title>Sargunpreet Singh — Full-stack developer</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="246" viewBox="0 0 1200 246" role="img" aria-label="Sargunpreet Singh — Data Analytics &amp; AI">
+  <title>Sargunpreet Singh — Data Analytics &amp; AI</title>
   <defs>
     <linearGradient id="fold" x2="0.85" y2="1"><stop stop-color="#68edec"/><stop offset=".46" stop-color="#68c7ff"/><stop offset="1" stop-color="#5568ee"/></linearGradient>
     <clipPath id="edge"><rect width="1200" height="246" rx="19"/></clipPath>
@@ -54,7 +54,7 @@
 <path opacity="0.43" d="M555 249.05 C640 249.05 670 241.41 755 227.69 S877 20.51 970 190.49 S1080 236.59 1240 40.28"/>
 <path opacity="0.41" d="M555 251 C640 251 670 245 755 230 S877 15 970 193 S1080 243 1240 38"/></g>
     <g transform="translate(56 61) scale(.4)"><path d="M4 33 30 7h64L74 27H44L37 34H6z" fill="#a1fbf2"/><path d="M96 67 70 93H6l20-20h30l7-7h31z" fill="#8a95ff"/><path d="M4 33h34l58 34H62z" fill="url(#fold)"/></g>
-    <text x="111" y="89" font-family="Consolas,monospace" fill="#a1e7fe" font-size="22" font-weight="bold" letter-spacing="3.2">FULL-STACK DEVELOPER</text>
+    <text x="111" y="89" font-family="Consolas,monospace" fill="#a1e7fe" font-size="22" font-weight="bold" letter-spacing="3.2">DATA ANALYTICS &amp; AI</text>
     <text x="54" y="172" font-family="Arial,Helvetica,sans-serif" font-size="71" letter-spacing="-3.2" fill="#f5f8ff" font-weight="700">Sargunpreet Singh</text>
   </g>
 </svg>

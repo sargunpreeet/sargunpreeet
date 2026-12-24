@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="372" viewBox="0 0 1200 372" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>QueryCanvas · Featured project · 2025 sample revenue by month</title>
+<defs>
+ <clipPath id="edge"><rect width="1200" height="372" rx="22"/></clipPath>
+ <linearGradient id="base" x2="1" y2=".4"><stop stop-color="#0c1426"/><stop offset="1" stop-color="#141d34"/></linearGradient>
+ <radialGradient id="glow" cx=".92" cy=".04" r=".96"><stop stop-color="#393397" stop-opacity=".54"/><stop offset="1" stop-color="#393397" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bars" x2="0" y2="1"><stop stop-color="#a99fff"/><stop offset="1" stop-color="#6564fe"/></linearGradient>
+ <linearGradient id="aqua" x2=".65" y2="1"><stop stop-color="#8dfbeb"/><stop offset="1" stop-color="#41a5fc"/></linearGradient>
+ <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.1" fill="#9daee6" opacity=".20"/></pattern>
+</defs>
+<g clip-path="url(#edge)">
+<rect x="0" y="0" width="1200" height="372" rx="0" fill="url(#base)" stroke="none" />
+<rect x="0" y="0" width="1200" height="372" rx="0" fill="url(#glow)" stroke="none" />
+<rect x="480" y="0" width="720" height="372" rx="0" fill="url(#grid)" stroke="none" /><g transform="translate(74 69) scale(1)"><circle cx="0" cy="0" r="18" fill="none" stroke="url(#aqua)" stroke-width="9"/><path d="M-17 10 -3 -3 5 4 12 -5 24 20H12L-3 6 -11 15Z" fill="#8f89ff"/></g><text x="114" y="76" fill="#baafff" font-size="21" font-weight="700" text-anchor="start" font-family="Consolas, monospace" letter-spacing="2.8">FEATURED PROJECT</text><text x="47" y="164" fill="#f5f7ff" font-size="73" font-weight="700" text-anchor="start" letter-spacing="-3">QueryCanvas</text><text x="51" y="218" fill="#d4defb" font-size="29" font-weight="500" text-anchor="start" >Ask a question. Check the math.</text><rect x="52" y="262" width="244" height="64" rx="15" fill="#8680ff" stroke="none" /><text x="73" y="303" fill="#080e24" font-size="27" font-weight="700" text-anchor="start" >Open demo</text><path d="M245 303l18 -18m-18 0h18v18" stroke="#080e24" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none" /><rect x="571" y="27" width="602" height="318" rx="20" fill="#10172ddd" stroke="#465277" /><text x="602" y="73" fill="#f5f7ff" font-size="25" font-weight="700" text-anchor="start" >Revenue</text><text x="1141" y="73" fill="#b3c1d8" font-size="21" font-weight="500" text-anchor="end" >Sample data  /  2025</text><text x="602" y="126" fill="#f5f7ff" font-size="46" font-weight="700" text-anchor="start" >$1,428,509</text><text x="1141" y="122" fill="#71e5e0" font-size="24" font-weight="600" text-anchor="end" >+23.1% vs 2024</text><path d="M605 280h533" stroke="#313b58" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M605 218h533" stroke="#313b58" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="4 6"/>
+<path d="M605 156h533" stroke="#313b58" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="4 6"/><rect x="609" y="225.2" width="28" height="54.8" rx="6" fill="url(#bars)" stroke="none" />
+<rect x="654.4" y="212.3" width="28" height="67.7" rx="6" fill="url(#bars)" stroke="none" />
+<rect x="699.8" y="219.4" width="28" height="60.6" rx="6" fill="url(#bars)" stroke="none" />
+<rect x="745.2" y="198.6" width="28" height="81.4" rx="6" fill="url(#bars)" stroke="none" />
+<rect x="790.6" y="204.2" width="28" height="75.8" rx="6" fill="url(#bars)" stroke="none" />
+<rect x="836" y="190.1" width="28" height="89.9" rx="6" fill="url(#bars)" stroke="none" />
+<rect x="881.4" y="208" width="28" height="72" rx="6" fill="url(#bars)" stroke="none" />
+<rect x="926.8" y="194.4" width="28" height="85.6" rx="6" fill="url(#bars)" stroke="none" />
+<rect x="972.2" y="177.6" width="28" height="102.4" rx="6" fill="url(#bars)" stroke="none" />
+<rect x="1017.6" y="185.9" width="28" height="94.1" rx="6" fill="url(#bars)" stroke="none" />
+<rect x="1063" y="158.1" width="28" height="121.9" rx="6" fill="url(#aqua)" stroke="none" />
+<rect x="1108.4" y="165.9" width="28" height="114.1" rx="6" fill="url(#bars)" stroke="none" /><text x="623" y="316" fill="#b3c1d8" font-size="20" font-weight="400" text-anchor="middle" >Jan</text><text x="759.2" y="316" fill="#b3c1d8" font-size="20" font-weight="400" text-anchor="middle" >Apr</text><text x="895.4" y="316" fill="#b3c1d8" font-size="20" font-weight="400" text-anchor="middle" >Jul</text><text x="1031.6" y="316" fill="#b3c1d8" font-size="20" font-weight="400" text-anchor="middle" >Oct</text><text x="1122.4" y="316" fill="#b3c1d8" font-size="20" font-weight="400" text-anchor="middle" >Dec</text>
+</g>
+</svg>
